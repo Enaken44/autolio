@@ -22,7 +22,7 @@
 <ul>
 <li>Before anything is sent, the app removes names, phone numbers, e-mail and street addresses, IBAN, card and account numbers, and tax codes. For garage bills it also removes the VIN and number plate. For registration documents and policies these two stay, because they are what is being read.</li>
 <li>The photo itself never leaves your iPhone — only the recognised text.</li>
-<li>Our server runs on Cloudflare Workers. It passes the text to Anthropic's Claude API, returns the result to the app and does not store the text. To prevent abuse it counts readings per random install ID, which is not linked to you, for up to 40 days, and uses your IP address only for short-term rate limiting.</li>
+<li>Our server runs on Cloudflare Workers. It passes the text to Anthropic's Claude API, returns the result to the app and does not store the text. To prevent abuse it checks with Apple App Attest that the request comes from the genuine app, keeps a random identifier of the app’s key together with a count of readings (not linked to you; forgotten after a year without use), and uses your IP address only for short-term rate limiting.</li>
 <li>Anthropic processes the text under its commercial terms: it does not use it to train its models and deletes it automatically after a limited period (normally 30 days), unless its safety systems flag it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's privacy center</a>.</li>
 </ul>
 
