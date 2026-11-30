@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autolio — Privacy</title><link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<a class="lang" href="privacy-uk.html">Українською</a>
+<a class="brand" href="index.html"><img src="icon.png" alt="">Autolio</a>
+<h1>Privacy Policy</h1>
+<p class="muted">Updated 30 November 2026</p>
+<div class="card"><strong>In short:</strong> Autolio has no accounts, ads, analytics or tracking. Your car records stay on your iPhone and in your own iCloud. Something leaves your phone only if you turn on reading documents with AI — and then only a document's text, with personal details removed.</div>
+
+<h2>Your records</h2>
+<p>Fill-ups, service visits, expenses, odometer readings, car photos, garage bills, insurance policies and registration documents are stored on your device. If you are signed in to iCloud, they sync through your private iCloud database (Apple CloudKit), which only you can access. We cannot see them.</p>
+
+<h2>Camera and photos</h2>
+<p>The camera is used to read fuel receipts, garage bills, registration documents, insurance policies and the odometer. Text is recognised on your iPhone by Apple's Vision framework. Photos and scans are kept only in the app on your devices.</p>
+
+<h2>Reading documents with AI (optional)</h2>
+<p>This is off until you agree to it in a one-time question, and you can turn it off at any time in Settings → Read documents with AI. When it is on, after a garage bill, policy or registration document has been read on your iPhone, its text is sent to Autolio's server to be read more accurately.</p>
+<ul>
+<li>Before anything is sent, the app removes names, phone numbers, e-mail and street addresses, IBAN, card and account numbers, and tax codes. For garage bills it also removes the VIN and number plate. For registration documents and policies these two stay, because they are what is being read.</li>
+<li>The photo itself never leaves your iPhone — only the recognised text.</li>
+<li>Our server runs on Cloudflare Workers. It passes the text to Anthropic's Claude API, returns the result to the app and does not store the text. To prevent abuse it counts readings per random install ID, which is not linked to you, for up to 40 days, and uses your IP address only for short-term rate limiting.</li>
+<li>Anthropic processes the text under its commercial terms: it does not use it to train its models and deletes it automatically after a limited period (normally 30 days), unless its safety systems flag it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's privacy center</a>.</li>
+</ul>
+
+<h2>Apple Pay fill-ups</h2>
+<p>If you set up the Shortcuts automation, iOS passes the payment's amount and merchant name to Autolio on your iPhone. Card details are never shared with the app, and nothing is sent to us.</p>
+
+<h2>Reminders and widgets</h2>
+<p>Service reminders are scheduled as local notifications on your device. Widgets read a summary that the app stores on your device.</p>
+
+<h2>Your data, your choice</h2>
+<p>You can export everything as a CSV file or a service history PDF from Settings. Deleting a car deletes its records; deleting the app removes the data from the device. Data synced to iCloud can be removed in the iOS Settings app → your name → iCloud → Manage Account Storage.</p>
+
+<h2>Children</h2>
+<p>Autolio does not collect personal data from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions: <a href="mailto:enaken.apps@gmail.com">enaken.apps@gmail.com</a></p>
+</main></body></html>
