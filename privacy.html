@@ -8,7 +8,7 @@
 <a class="lang" href="privacy-uk.html">Українською</a>
 <a class="brand" href="index.html"><img src="icon.png" alt="">Autolio</a>
 <h1>Privacy Policy</h1>
-<p class="muted">Updated 30 November 2026</p>
+<p class="muted">Updated 24 December 2026</p>
 <div class="card"><strong>In short:</strong> Autolio has no accounts, ads, analytics or tracking. Your car records stay on your iPhone and in your own iCloud. Something leaves your phone only if you turn on reading documents with AI — and then only a document's text, with personal details removed.</div>
 
 <h2>Your records</h2>
@@ -18,9 +18,9 @@
 <p>The camera is used to read fuel receipts, garage bills, registration documents, insurance policies and the odometer. Text is recognised on your iPhone by Apple's Vision framework. Photos and scans are kept only in the app on your devices.</p>
 
 <h2>Reading documents with AI (optional)</h2>
-<p>This is off until you agree to it in a one-time question, and you can turn it off at any time in Settings → Read documents with AI. When it is on, after a garage bill, policy or registration document has been read on your iPhone, its text is sent to Autolio's server to be read more accurately.</p>
+<p>This is off until you agree to it in a one-time question, and you can turn it off at any time in Settings → Read documents with AI. When it is on, after a fuel receipt, garage bill, policy or registration document has been read on your iPhone, its text is sent to Autolio's server to be read more accurately.</p>
 <ul>
-<li>Before anything is sent, the app removes names, phone numbers, e-mail and street addresses, IBAN, card and account numbers, and tax codes. For garage bills it also removes the VIN and number plate. For registration documents and policies these two stay, because they are what is being read.</li>
+<li>Before anything is sent, the app removes names, phone numbers, e-mail and street addresses, IBAN, card and account numbers, and tax codes. For receipts and garage bills it also removes the VIN and number plate. For registration documents and policies these two stay, because they are what is being read.</li>
 <li>The photo itself never leaves your iPhone — only the recognised text.</li>
 <li>Our server runs on Cloudflare Workers. It passes the text to Anthropic's Claude API, returns the result to the app and does not store the text. To prevent abuse it checks with Apple App Attest that the request comes from the genuine app, keeps a random identifier of the app’s key together with a count of readings (not linked to you; forgotten after a year without use), and uses your IP address only for short-term rate limiting.</li>
 <li>Anthropic processes the text under its commercial terms: it does not use it to train its models and deletes it automatically after a limited period (normally 30 days), unless its safety systems flag it. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's privacy center</a>.</li>
